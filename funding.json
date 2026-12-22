@@ -14,7 +14,7 @@
   "projects": [
     {
       "guid": "olchiki-ocr",
-      "name": "olchiki-ocr",
+      "name": "Ahla",
       "description": "Ol Chiki AI is an open-source research initiative building AI models for the Santali language and Ol Chiki script, from character recognition to speech, translation, and linguistic analysis.",
       "webpageUrl": {
         "url": "https://olchikiai.github.io/"

@@ -15,7 +15,7 @@
     {
       "guid": "olchiki-ocr",
       "name": "Ahla",
-      "description": "Ol Chiki AI is an open-source research initiative building AI models for the Santali language and Ol Chiki script, from character recognition to speech, translation, and linguistic analysis.",
+      "description": "Ol Chiki (Santali) text recognition. It reads a whole scanned document — segment a page into its words/lines and recognize them in reading order — or a single pre-cropped word/line image.",
       "webpageUrl": {
         "url": "https://olchikiai.github.io/"
       },
